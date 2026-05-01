@@ -6,7 +6,7 @@ import lombok.Data;
 
 @Data
 
-public class CargaLibrosDto {
+public class LibrosDto {
     private String codigo;
     private String titulo;
     private String autor;

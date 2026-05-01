@@ -10,7 +10,6 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-import java.util.Date;
 
 @Entity
 @Table(name = "Libro")
@@ -33,8 +32,8 @@ public class libro {
     private String editorial;
 
     @Column(nullable = false)
-    private Date fechaLanzamiento;
+    private String fechaLanzamiento;
 
     @Column(nullable = false)
-    private Date fechaEdicion;
+    private String fechaEdicion;
 }

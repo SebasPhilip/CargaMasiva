@@ -4,17 +4,19 @@ import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
-@Table(name = "Carga Usuarios")
+@Table(name = "Libros")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class CargaUsuarios {
+public class Libros {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) // MySQL usa Identity habitualmente
     private Long id;
 
-    private Integer run;
-    private String nombre;
-    private String apellido;
-
+    private String codigo;
+    private String titulo;
+    private String autor;
+    private String editorial;
+    
 }
+
